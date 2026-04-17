@@ -1,0 +1,20 @@
+.home {}
+.hero { min-height: 60vh; display: flex; align-items: center; padding: 80px 24px; max-width: 1280px; margin: 0 auto; background: radial-gradient(ellipse at center, rgba(16,185,129,0.07) 0%, transparent 70%); }
+.heroContent { flex: 1; max-width: 700px; }
+.heroTag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3); color: var(--primary); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-bottom: 24px; }
+.heroTitle { font-size: clamp(32px, 5vw, 54px); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+.highlight { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.heroSubtitle { font-size: 17px; color: var(--text-muted); margin-bottom: 32px; line-height: 1.7; }
+.searchBox { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1.5px solid var(--border); border-radius: 16px; padding: 12px 16px; margin-bottom: 40px; max-width: 600px; }
+.searchBox input { flex: 1; background: none; border: none; outline: none; font-size: 16px; color: var(--text); }
+.heroStats { display: flex; gap: 40px; }
+.stat strong { display: block; font-size: 28px; font-weight: 800; color: var(--primary); }
+.stat span { font-size: 13px; color: var(--text-muted); }
+.section { padding: 60px 0; }
+.sectionTitle { font-size: 26px; font-weight: 800; }
+.viewAll { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--primary); font-weight: 600; }
+.typeGrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.typeCard { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 24px 12px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); font-size: 13px; font-weight: 600; text-align: center; transition: all 0.2s; cursor: pointer; }
+.typeCard:hover { border-color: var(--primary); background: rgba(16,185,129,0.08); transform: translateY(-3px); }
+@keyframes shimmer { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+@media (max-width: 768px) { .typeGrid { grid-template-columns: repeat(3, 1fr); } }

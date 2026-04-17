@@ -1,0 +1,25 @@
+.home {}
+.hero { min-height: 85vh; display: flex; align-items: center; padding: 60px 24px; max-width: 1280px; margin: 0 auto; gap: 60px; }
+.heroContent { flex: 1; }
+.heroTag { display: inline-flex; align-items: center; gap: 8px; background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.3); color: var(--primary); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-bottom: 24px; }
+.heroTitle { font-size: clamp(32px, 5vw, 54px); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+.highlight { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.heroSubtitle { font-size: 17px; color: var(--text-muted); margin-bottom: 36px; line-height: 1.7; max-width: 500px; }
+.heroActions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+.heroStats { display: flex; gap: 40px; }
+.stat strong { display: block; font-size: 28px; font-weight: 800; color: var(--primary); }
+.stat span { font-size: 13px; color: var(--text-muted); }
+.heroVisual { flex: 1; display: flex; justify-content: center; }
+.examCard { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; width: 320px; box-shadow: 0 20px 60px rgba(14,165,233,0.15); }
+.examHeader { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 20px; color: var(--primary); }
+.examProgress { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; margin-bottom: 20px; }
+.examProgressBar { height: 100%; width: 65%; background: linear-gradient(90deg, var(--primary), var(--secondary)); border-radius: 3px; animation: progress 3s ease-in-out infinite alternate; }
+@keyframes progress { from { width: 40%; } to { width: 80%; } }
+.examBars { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.examBar { height: 10px; width: var(--w); background: linear-gradient(90deg, rgba(14,165,233,0.4), rgba(139,92,246,0.4)); border-radius: 5px; animation: shimmer 2s ease-in-out infinite alternate; }
+@keyframes shimmer { from { opacity: 0.6; } to { opacity: 1; } }
+.examStatus { font-size: 14px; font-weight: 600; color: var(--success); }
+.features { padding: 80px 0; background: var(--bg2); }
+.roles { padding: 80px 0; }
+.sectionTitle { font-size: 28px; font-weight: 800; }
+@media (max-width: 768px) { .hero { flex-direction: column; text-align: center; } .heroVisual { display: none; } }

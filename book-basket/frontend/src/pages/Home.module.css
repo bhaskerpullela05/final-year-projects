@@ -1,0 +1,93 @@
+.home { }
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  gap: 60px;
+}
+.heroContent { flex: 1; }
+.heroTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(108,63,207,0.15);
+  border: 1px solid rgba(108,63,207,0.3);
+  color: var(--primary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+.heroTitle { font-size: clamp(36px, 5vw, 58px); font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+.highlight {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.heroSubtitle { font-size: 18px; color: var(--text-muted); margin-bottom: 36px; line-height: 1.7; max-width: 500px; }
+.heroActions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+.heroStats { display: flex; gap: 40px; }
+.stat strong { display: block; font-size: 28px; font-weight: 800; color: var(--primary); }
+.stat span { font-size: 13px; color: var(--text-muted); }
+.heroVisual { flex: 1; display: flex; justify-content: center; align-items: center; }
+.bookStack { position: relative; width: 300px; height: 300px; }
+.floatingBook {
+  position: absolute;
+  font-size: 56px;
+  animation: float 3s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.6s);
+  top: calc(var(--i) * 40px);
+  left: calc(var(--i) * 30px);
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(-5deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.section { padding: 60px 0; }
+.sectionTitle { font-size: 26px; font-weight: 800; }
+.viewAll { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--primary); font-weight: 600; }
+
+.catGrid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+.catCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.catCard:hover { border-color: var(--primary); background: rgba(108,63,207,0.1); transform: translateY(-2px); }
+.catIcon { font-size: 28px; }
+
+.booksGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.skeleton { height: 300px; background: var(--card); border-radius: var(--radius); animation: shimmer 1.5s infinite; }
+@keyframes shimmer { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+
+.banner { padding: 60px 0; background: linear-gradient(135deg, rgba(108,63,207,0.1), rgba(236,72,153,0.1)); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.bannerContent { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+.bannerContent h2 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+.bannerContent p { color: var(--text-muted); }
+.bannerContent > div { flex: 1; }
+
+@media (max-width: 768px) {
+  .hero { flex-direction: column; text-align: center; }
+  .heroSubtitle { margin: 0 auto 36px; }
+  .heroActions { justify-content: center; }
+  .heroStats { justify-content: center; }
+  .catGrid { grid-template-columns: repeat(4, 1fr); }
+  .heroVisual { display: none; }
+}

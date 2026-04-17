@@ -1,0 +1,25 @@
+.authPage { min-height: calc(100vh - 64px); display: flex; align-items: center; justify-content: center; padding: 40px 24px; background: radial-gradient(ellipse at top, rgba(16,185,129,0.08) 0%, transparent 60%); }
+.authCard { width: 100%; max-width: 440px; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+.authHeader { text-align: center; margin-bottom: 32px; }
+.authHeader h1 { font-size: 28px; font-weight: 800; margin: 12px 0 6px; }
+.authHeader p { color: var(--text-muted); font-size: 15px; }
+.form { display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+.inputGroup { position: relative; }
+.inputIcon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+  z-index: 1;
+}
+.inputGroup :global(.input) {
+  padding-left: 42px;
+}
+.demoBox { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font-size: 13px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.8; }
+.demoBox strong { color: var(--text); display: block; margin-bottom: 4px; }
+.switchLink { text-align: center; font-size: 14px; color: var(--text-muted); }
+.switchLink a { color: var(--primary); font-weight: 600; }
